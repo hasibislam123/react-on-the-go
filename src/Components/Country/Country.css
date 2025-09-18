@@ -1,0 +1,15 @@
+.Card{
+ 
+  border:  4px solid black;
+  border-radius: 20px;
+  box-shadow: 10px;
+  background-color: #a68a64;
+  padding: 10px;
+
+}
+.card-img{
+  border-radius: 10px;
+}
+.country-visited{
+    background-color: #bde0fe;
+}
