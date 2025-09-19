@@ -3,11 +3,12 @@
 import React, { useState } from 'react';
 import './Country.css';
 
-const Country = ({ countryi }) => {
+const Country = ({ countryi, handlevisitadCountry }) => {
   const [visited, setVisited] = useState(false);
-
+  
   const handleVisited = () => {
     setVisited(!visited); // toggle true/false
+    handlevisitadCountry(countryi)
     console.log("button Click");
   };
 
